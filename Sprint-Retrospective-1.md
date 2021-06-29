@@ -7,13 +7,9 @@
 
 **What is not working** 
 
- * 
- * 
- * 
+ * NR4: Availability - Determine Hosting Platform & Deployment Strategy with High Availability
 
-**Issues Faced and Handled** 
+**Improvements** 
 
-
-  * 
-  * 
-  * 
+ * FR12: Third-party education
+ * FR13: First-party education
