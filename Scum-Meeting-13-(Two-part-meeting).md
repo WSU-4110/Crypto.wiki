@@ -8,6 +8,6 @@
 | Scum Meeting 13 (PART TWO) |
 |---|
 | **Contributors**: Viona Veseli, Ian Kwiotek, Chris Gumieny, Sadeem Shamoun, Abdul Rashid, Paul Weliczko |
-| **Description:** Assigned Sprint 2 issues to each member. Started to work on Assignment 5 |
+| **Description:** Assigned Sprint 2 issues to each member, added new issues to GitHub,  started to work on Assignment 5 |
 | **Date:** 06/22/2021 |
 | **Time:** 4:30pm - 6:15pm |
