@@ -1,4 +1,4 @@
-| Scum Meeting 8 |
+| Scrum Meeting 8 |
 |---|
 | **Contributors**: Viona Veseli, Ian Kwiotek, Chris Gumieny, Sadeem Shamoun, Abdul Rashid, Paul Weliczko |
 | **Description:** Talked about presentation 2 and assignment 3 again. Check in with each team member progress so far for Sprint 1. |
