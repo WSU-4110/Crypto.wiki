@@ -1,5 +1,3 @@
-# Sprint Planning 1 #
-
 In our first sprint we will be focusing on completing these requirements:
 
 
