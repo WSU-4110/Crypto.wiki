@@ -21,31 +21,31 @@
 
   * [05/20/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-1)
 
-  * [05/22/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-2)
+  * [05/22/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-2)
 
-  * [05/24/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-3)
+  * [05/24/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-3)
 
- * [05/29/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-4)
+ * [05/29/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-4)
 
- * [05/31/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-5)
+ * [05/31/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-5)
 
- * [06/01/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-6-(Two-part-meeting))
+ * [06/01/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-6)
 
- * [06/07/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-7)
+ * [06/07/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-7)
 
- * [06/08/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-8)
+ * [06/08/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-8)
 
- * [06/12/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-9)
+ * [06/12/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-9)
 
- * [06/14/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-10)
+ * [06/14/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-10)
 
- * [06/15/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-11)
+ * [06/15/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-11)
 
- * [06/21/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-12)
+ * [06/21/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-12)
 
- * [06/22/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-13-(Two-part-meeting))
+ * [06/22/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-13)
 
- * [06/26/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-14)
+ * [06/26/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-14)
 
 
 **Sprint Retrospective**
