@@ -5,9 +5,12 @@
  * FR2: User Authentication
  * NR1: Security - Encrypt User Data 
 
+
 **What is not working** 
 
  * NR4: Availability - Determine Hosting Platform & Deployment Strategy with High Availability
+
+
 
 **Improvements** 
 
