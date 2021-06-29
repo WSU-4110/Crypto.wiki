@@ -7,7 +7,7 @@
 
 | Scum Meeting 6: PART TWO (optional meeting)|
 |---|
-| **Contributors**: Viona Veseli, Ian Kwiotek, Sadeem Shamoun,  |
+| **Contributors**: Viona Veseli, Ian Kwiotek, Sadeem Shamoun  |
 | **Description:** Ian Kwiotek showed us how commit on Git properly. He showed us how to create pull requests, how to commit, how to merge and etc. He sent us a document that has step-by-step instructions for Git commits.  |
 | **Date:** 06/01/2021 |
 | **Time:** 7:30pm - 7:52pm |
