@@ -16,7 +16,7 @@
  * [Sprint Planning 3](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-3)
 
 
-**Scum Meetings**
+**Scrum Meetings**
 
 
   * [05/20/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-1)
