@@ -1,4 +1,4 @@
-| Scum Meeting 9 |
+| Scrum Meeting 9 |
 |---|
 | **Contributors**: Viona Veseli, Ian Kwiotek, Chris Gumieny, Sadeem Shamoun, Abdul Rashid, Paul Weliczko |
 | **Description:** Showed what we did for presentation two so far, worked on assignment 3 part one again, answered questions about tech environment, made changes to Sprint 1 and which issues we wanted to complete for Sprint 1, changed which database we were going to use. |
