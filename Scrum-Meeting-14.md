@@ -1,4 +1,4 @@
-| Scum Meeting 14 (optional) |
+| Scrum Meeting 14 (optional) |
 |---|
 | **Contributors**: Viona Veseli, Ian Kwiotek, Chris Gumieny, Paul Weliczko |
 | **Description:** Showed what each member has completed for Sprint 2, changes which issues were assigned to certain members.  |
