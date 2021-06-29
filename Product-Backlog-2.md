@@ -1,0 +1,5 @@
+ - the requirements 
+ - a list of desired work on project 
+ - ideally expressed as list of user stories with "story points" such that each item has value to users or customers of the product 
+ - prioritized by the product owner 
+ - re-prioritized at the start  of each sprint 
