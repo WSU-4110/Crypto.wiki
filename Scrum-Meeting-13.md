@@ -1,4 +1,4 @@
-| Scum Meeting 13 (PART ONE) (optional) |
+| Scrum Meeting 13 (PART ONE) (optional) |
 |---|
 | **Contributors**: Viona Veseli, Ian Kwiotek |
 | **Description:** Reviewed assignment 4 and made changes to incorrect parts of assignment. Completed the assignment.  |
