@@ -1,4 +1,4 @@
-| Scum Meeting 6: PART ONE |
+| Scrum Meeting 6: PART ONE |
 |---|
 | **Contributors**: Viona Veseli, Chris Gumieny, Sadeem Shamoun, Abdul Rashid, Paul Weliczko, Ian Kwiotek |
 | **Description:** Started to work on assignment three, setting up environment for react applications, Sprint planning 1 where we assigned issues to group members for presentation two.  |
