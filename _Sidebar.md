@@ -7,6 +7,13 @@
 
 **Sprint Planning**
 
+  * [Sprint Planning 1](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-1)
+
+ * [Sprint Planning 2](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-2)
+
+ * [Sprint Planning 3](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-3)
+
+
 **Scum Meetings**
 
 
