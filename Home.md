@@ -1,6 +1,6 @@
 # Crypto #
 
-description right here 
+React Application for cryptocurrency 
 
 ## Group Members ##
 
