@@ -39,5 +39,5 @@
  * [06/26/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-14)
 
 
-** Sprint Retrospective **
+**Sprint Retrospective**
 
