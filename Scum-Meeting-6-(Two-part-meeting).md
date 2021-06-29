@@ -1,7 +1,7 @@
 | Scum Meeting 6: PART ONE |
 |---|
 | **Contributors**: Viona Veseli, Chris Gumieny, Sadeem Shamoun, Abdul Rashid, Paul Weliczko, Ian Kwiotek |
-| **Description:** Started to work on assignment three, setting up environment for react applications, assigned issues to group members for presentation two.  |
+| **Description:** Started to work on assignment three, setting up environment for react applications, Sprint planning 1 where we assigned issues to group members for presentation two.  |
 | **Date:** 06/01/2021 |
 | **Time:** 4:30pm - 6:15pm |
 
