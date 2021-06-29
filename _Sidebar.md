@@ -19,7 +19,7 @@
 **Scrum Meetings**
 
 
-  * [05/20/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-1)
+  * [05/20/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-1)
 
   * [05/22/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-2)
 
