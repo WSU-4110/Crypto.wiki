@@ -1,4 +1,3 @@
-# Sprint Retrospective 1 #
 
 **What is working**
 
