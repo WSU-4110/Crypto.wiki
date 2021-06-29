@@ -1,4 +1,4 @@
-| Scum Meeting 1 |
+| Scrum Meeting 1 |
 |---|
 | **Contributors**: Viona Veseli, Chris Gumieny, Sadeem Shamoun, Abdul Rashid |
 | **Description:**  Gathered ideas from group members for the project. |
