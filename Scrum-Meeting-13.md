@@ -5,7 +5,7 @@
 | **Date:** 06/22/2021 |
 | **Time:** 2:00pm - 2:20pm |
 
-| Scum Meeting 13 (PART TWO) |
+| Scrum Meeting 13 (PART TWO) |
 |---|
 | **Contributors**: Viona Veseli, Ian Kwiotek, Chris Gumieny, Sadeem Shamoun, Abdul Rashid, Paul Weliczko |
 | **Description:** Sprint planning 2 where we assigned Sprint 2 issues to each member, added new issues to GitHub,  started to work on Assignment 5 |
