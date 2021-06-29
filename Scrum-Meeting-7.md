@@ -1,4 +1,4 @@
-| Scum Meeting 7 |
+| Scrum Meeting 7 |
 |---|
 | **Contributors**: Viona Veseli, Ian Kwiotek, Chris Gumieny, Sadeem Shamoun, Abdul Rashid, Paul Weliczko |
 | **Description:** Worked on assignment 3 part one again, listed out different functional stories, checked in with everyone and their progress  |
