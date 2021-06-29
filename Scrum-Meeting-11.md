@@ -1,4 +1,4 @@
-| Scum Meeting 11 (optional) |
+| Scrum Meeting 11 (optional) |
 |---|
 | **Contributors**: Viona Veseli, Ian Kwiotek, Sadeem Shamoun, Abdul Rashid, Paul Weliczko |
 | **Description:** Practiced presentation 2 |
