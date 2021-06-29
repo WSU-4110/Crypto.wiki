@@ -10,11 +10,11 @@
 **Scum Meetings**
 
 
- * [05/20/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-1)
+  * [05/20/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-1)
 
- * [05/22/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-2)
+  * [05/22/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-2)
 
- * [05/24/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-3)
+  * [05/24/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-3)
 
  * [05/29/2021](https://github.com/WSU-4110/Crypto/wiki/Scum-Meeting-4)
 
@@ -41,8 +41,8 @@
 
 **Sprint Retrospective**
 
- *[Sprint Retrospective 1](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-1)
+ * [Sprint Retrospective 1](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-1)
 
- *[Sprint Retrospective 2](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-2)
+ * [Sprint Retrospective 2](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-2)
 
- *[Sprint Retrospective 3](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-3)
+ * [Sprint Retrospective 3](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-3)
