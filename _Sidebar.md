@@ -51,6 +51,13 @@
 
  * [06/26/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-14)
 
+ * [06/29/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-15)
+ 
+ * [07/01/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-16)
+
+ * [07/03/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-17)
+
+
 
 **Sprint Retrospective**
 
