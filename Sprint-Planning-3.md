@@ -11,7 +11,6 @@ In our third sprint we will be focusing on completing these requirements:
  * FR10: Manage alert enrollment status
  * FR11: Search site for cryptocurrency’s statistics
  * FR12: Third-party education
- * FR14: Cryptocurrency Price Chart
  * FR15: Cryptocurrency Statistics
  * FR18: Create Alert Mechanism
 
@@ -21,4 +20,5 @@ These features are now secondary features:
 
  * FR6: Create watchlist
  * FR7: Manage watchlist
+ * FR14: Cryptocurrency Price Chart
 
