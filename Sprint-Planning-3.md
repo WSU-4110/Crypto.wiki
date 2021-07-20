@@ -2,7 +2,8 @@
 
 In our third sprint we will be focusing on completing these requirements:
 
-
+ * NR2: Privacy - Privacy Agreement
+ * NR5: Performance - User interaction errors will be kept to a minimum.
  * FR3: Email Signup
  * FR5: System update notifications
  * FR8: Enrolling in price target alerts
