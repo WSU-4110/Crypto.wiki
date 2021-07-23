@@ -1,4 +1,6 @@
 
+|                  |                                                           |
+| ---------------- | --------------------------------------------------------- |
 | **Contributors** | Viona Veseli, Chris Gumieny, Sadeem Shamoun, Abdul Rashid |
 | **Description:** | Gathered ideas from group members for the project. |
 | **Date:** | 05/20/2021 |
