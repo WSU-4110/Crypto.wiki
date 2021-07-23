@@ -1,4 +1,13 @@
-## 07/13/2021 ##
+# Sprint 1 Planning
+
+## Overview
+
+Sprint 1 Dates
+
+- Start: 07/13/2021
+- End: 
+
+## Planned Deliverables
 
 In our third sprint we will be focusing on completing these requirements:
 

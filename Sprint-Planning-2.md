@@ -1,4 +1,13 @@
-## 06/22/2021 ##
+# Sprint 2 Planning
+
+## Overview
+
+Sprint 2 Dates
+
+- Start: 06/22/2021
+- End: 
+
+## Planned Deliverables
 
 In our second sprint we will be focusing on completing these requirements:
 

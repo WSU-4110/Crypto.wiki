@@ -1,5 +1,9 @@
- - the requirements 
- - a list of desired work on project 
- - ideally expressed as list of user stories with "story points" such that each item has value to users or customers of the product 
- - prioritized by the product owner 
- - re-prioritized at the start  of each sprint 
+# Sprint 2 Product Backlog
+
+This page displays a snapshot of our Product Backlog status at the beginning and end of Sprint 2.
+
+## Product Backlog Sprint 2 START
+
+[[/images/s2start.PNG]]
+
+## Backlog Status at Sprint 2 END
