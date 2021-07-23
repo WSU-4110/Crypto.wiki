@@ -1,4 +1,3 @@
-# Sprint 2 Planning
 
 ## Overview
 

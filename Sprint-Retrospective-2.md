@@ -28,8 +28,4 @@
  * FR3: Email Signup
  * FR13: First-party education
 
-**Backlog Status at Sprint 2 START** 
 
-[[/images/s2start.PNG]]
-
-**Backlog Status at Sprint 2 END** 
