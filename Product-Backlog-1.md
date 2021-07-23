@@ -2,7 +2,7 @@
 
 ## Sprint 1 Planned Deliverables
 
-| **Feature Title**                                                                                                                                 | **Priority** | **Requirement Type** |
+| **Feature**                                                                                                                                 | **Priority** | **Requirement Type** |
 | --------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ---------------- |
 | [NR1: Security - Encrypt User Data](https://github.com/WSU-4110/Crypto/issues/19)                                                           | 1        | Non-Functional   |
 | [NR4: Availability - Determine Hosting Platform & Deployment Strategy with High Availability](https://github.com/WSU-4110/Crypto/issues/22) | 4        | Non-Functional   |
