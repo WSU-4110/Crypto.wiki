@@ -26,7 +26,9 @@ React Application for Cryptocurrency
 | **Coding Convention**    | e                     |
 | **Bug Management**       | f                     |
 | **Documentation**        | g                     |
-| **Product Backlog**      | - [Product Backlog Sprint 1](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-1) - [Product Backlog Sprint 2](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-2) - [Product Backlog Sprint 31](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-3) |
+| **Product Backlog**      | - [Product Backlog Sprint 1](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-1) 
+- [Product Backlog Sprint 2](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-2) 
+- [Product Backlog Sprint 31](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-3) |
 | **Sprint Planning**      | i                     |
 | **Collaboration**        | j                     |
 | **Scrum Meetings**       | k                     |
