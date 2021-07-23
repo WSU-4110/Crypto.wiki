@@ -1,12 +1,33 @@
-# Crypto #
+# Crypto
 
-React Application for cryptocurrency 
+React Application for Cryptocurrency
 
-## Group Members ##
+## Hosted Site Location
 
- * Viona Veseli 
- * Chris Gumieny
- * Ian Kwiotek
- * Abdul Rashid
- * Sadeem Shamoun
- * Paul Weliczko
+[Crypto Pro](https://auth-development-751fc.web.app/)
+
+## Group 3 Team Members
+
+- Viona Veseli (Team Leader)
+- Chris Gumieny
+- Ian Kwiotek
+- Abdul Rashid
+- Sadeem Shamoun
+- Paul Weliczko
+
+## Project Criterion Reference Table
+
+| Criterion            | Supporting Wiki Pages |
+| -------------------- | --------------------- |
+| Features             | a                     |
+| Software Design      | b                     |
+| Unit Testing         | c                     |
+| Code Reviews         | d                     |
+| Coding Convention    | e                     |
+| Bug Management       | f                     |
+| Documentation        | g                     |
+| Product Backlog      | h                     |
+| Sprint Planning      | i                     |
+| Collaboration        | j                     |
+| Scrum Meetings       | k                     |
+| Sprint Retrospective | l                     |
