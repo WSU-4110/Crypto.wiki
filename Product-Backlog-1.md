@@ -1,7 +1,8 @@
 # Sprint 1 Product Backlog
 
-# Sprint 1 Planned Deliverables
-| Feature Title                                                                                                                                 | Priority | Requirement Type |
+## Sprint 1 Planned Deliverables
+
+| **Feature Title**                                                                                                                                 | **Priority** | **Requirement Type** |
 | --------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ---------------- |
 | [NR1: Security - Encrypt User Data](https://github.com/WSU-4110/Crypto/issues/19)                                                           | 1        | Non-Functional   |
 | [NR4: Availability - Determine Hosting Platform & Deployment Strategy with High Availability](https://github.com/WSU-4110/Crypto/issues/22) | 4        | Non-Functional   |
@@ -11,10 +12,10 @@
 | [FR4: Manage Email Enrollment Status](https://github.com/WSU-4110/Crypto/issues/7)                                                          | 4        | Functional       |
 | [FR5: System update notifications](https://github.com/WSU-4110/Crypto/issues/8)                                                             | 5        | Functional       |
  
-**Backlog Status at Sprint 1 START** 
+## Backlog Status at Sprint 1 START
 
 [[/images/s1start.PNG]]
 
-**Backlog Status at Sprint 1 END** 
+## Backlog Status at Sprint 1 END
 
 [[/images/s1end.PNG]]
