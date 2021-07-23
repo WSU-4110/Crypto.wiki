@@ -16,6 +16,8 @@
 
 ## Bug Management
 
+- [Bug Management](https://github.com/WSU-4110/Crypto/wiki/Bug-Management)
+
 ## Documentation
 
 ## Product Backlog
