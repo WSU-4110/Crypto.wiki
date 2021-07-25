@@ -2,7 +2,8 @@
 
 **What is working**
 
- * NR1: Security - Encrypt User Data 
+ * NR1: Security - Encrypt User Data
+ * NR3: Usability - FAQ User Documentation
  * NR4: Availability - Determine Hosting Platform & Deployment Strategy with High Availability
  * FR1: User Registration
  * FR2: User Authentication
