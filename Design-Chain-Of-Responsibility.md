@@ -12,9 +12,9 @@ Because we are not dealing with objects in functional programming, we can consid
 
 | Location          | Branch Name | Commit URI                                                                                                                                                                                   | Functions |
 | ----------------- | ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
-| Front End Project | main        | [https://github.com/WSU-4110/Crypto/commit/f8174b3b487f8b0d03ba2d19378631948fbbf742](https://github.com/WSU-4110/Crypto/commit/f8174b3b487f8b0d03ba2d19378631948fbbf742)                     | handleSubmit(),  postUser()         |
+| Front End Project | main        | [https://github.com/WSU-4110/Crypto/commit/f8174b3b487f8b0d03ba2d19378631948fbbf742](https://github.com/WSU-4110/Crypto/commit/f8174b3b487f8b0d03ba2d19378631948fbbf742)                     | `handleSubmit()`,  `postUser()`         |
 |                   |
-| Back End Project  | main        | [https://github.com/WSU-4110/Crypto-Functions/commit/0bf76c7f021ab5ace074f5681e3b29949c8430e6](https://github.com/WSU-4110/Crypto-Functions/commit/0bf76c7f021ab5ace074f5681e3b29949c8430e6) |    app.post()       |
+| Back End Project  | main        | [https://github.com/WSU-4110/Crypto-Functions/commit/0bf76c7f021ab5ace074f5681e3b29949c8430e6](https://github.com/WSU-4110/Crypto-Functions/commit/0bf76c7f021ab5ace074f5681e3b29949c8430e6) |    `app.post()`       |
 
 ## UML Class Diagram
 
@@ -22,9 +22,9 @@ Because we are not dealing with objects in functional programming, we can consid
 
 ## Explanation of Benefits
 
-Utilizing the Chain of Responsibility design pattern allows the Crypto project to decouple the sender from the receiver when creating a new user in the User database. By giving more than one function a chance to handle the request, we limit the amount of logic required in each of the three functions utilized in the chain ( handleSubmit()  postUser()  app.post() ). This allows us to create additional HTTP endpoints which can then be leverage by the upstream functions within the front-end to perform additional actions, such as updating a user in the database or deleting a user in the database.
+Utilizing the Chain of Responsibility design pattern allows the Crypto project to decouple the sender from the receiver when creating a new user in the User database. By giving more than one function a chance to handle the request, we limit the amount of logic required in each of the three functions utilized in the chain ( `handleSubmit()`, `postUser()`, `app.post()` ). This allows us to create additional HTTP endpoints which can then be leveraged by the upstream functions within the front-end to perform additional actions, such as updating a user in the database or deleting a user in the database.
 
-For example, the handleSubmit() function may try to Post a user to the User database. If the user already exists, then the handleSubmit() function could call an updateUser() function to update an existing User record. In this way we chain the functions together to perform updates within the User database.
+For example, the `handleSubmit()` function may try to Post a user to the User database. If the user already exists, then the `handleSubmit()` function could call an `updateUser()` function to update an existing User record. In this way, we chain the functions together to perform updates within the User database.
 
 A list of benefits of using the Chain of Responsibility design pattern include:
 
@@ -35,7 +35,7 @@ A list of benefits of using the Chain of Responsibility design pattern include:
 
 There are minimal consequences of using the Chain of Responsibility design pattern. Perhaps the most important consequence of using this pattern is understating how the functions are chained together to create a record in the User database. 
 
-As a result, refactoring this code may prove time consuming as the developer will need to modify the logic within each of the three functions across two separate projects, the front-end and the back-end, should they decide to change how a user is created in the User database.
+As a result, refactoring this code may prove time-consuming as the developer will need to modify the logic within each of the three functions across two separate projects, the front-end and the back-end, should they decide to change how a user is created in the User database.
 
 It is worth noting that the consequences of utilizing this design pattern are diminished by using a functional programming style, as we can easily swap one function in the dependency chain with another function.
 
