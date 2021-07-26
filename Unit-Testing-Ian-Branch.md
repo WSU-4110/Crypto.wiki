@@ -25,4 +25,4 @@ Furthermore, the following screen captures shows the Code Coverage results for t
 
 - 100% code coverage for each component is the most ideal output that can be derived from unit testing!
 
-[[/images/ccResults.PNG]]
+[[/images/ccResults.png]]
