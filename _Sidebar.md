@@ -8,6 +8,9 @@
 
 ## Software Design
 
+- [Software Design Overview](https://github.com/WSU-4110/Crypto/wiki/Software-Design-Overview)
+- [Design - Chain of Responsibility](https://github.com/WSU-4110/Crypto/wiki/Design-Chain-Of-Responsibility)
+
 ## Unit Testing
 
 ## Code Reviews
