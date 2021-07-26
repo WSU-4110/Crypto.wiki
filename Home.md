@@ -18,15 +18,15 @@ React Application for Cryptocurrency
 
 | **Criterion**            | **Supporting Wiki Pages** |
 | -------------------- | --------------------- |
-| **Features**             | a                     |
-| **Software Design**      | b                     |
-| **Unit Testing**         | c                     |
-| **Code Reviews**         | d                     |
+| **Features**             | [Features](https://github.com/WSU-4110/Crypto/wiki/Features)                   |
+| **Software Design**      | [Software Design Overview](https://github.com/WSU-4110/Crypto/wiki/Software-Design-Overview), [Design - Chain of Responsibility](https://github.com/WSU-4110/Crypto/wiki/Design-Chain-Of-Responsibility)                     |
+| **Unit Testing**         | [Unit Testing Overview](https://github.com/WSU-4110/Crypto/wiki/Unit-Testing), [Unit Testing- Ian's Branch](https://github.com/WSU-4110/Crypto/wiki/Unit-Testing-Ian-Branch)                      |
+| **Code Reviews**         | [Code Reviews](https://github.com/WSU-4110/Crypto/wiki/Code-Reviews)                     |
 | **Coding Convention**    | e                     |
-| **Bug Management**       | f                     |
+| **Bug Management**       | [Bug Management](https://github.com/WSU-4110/Crypto/wiki/Bug-Management)                     |
 | **Documentation**        | g                     |
 | **Product Backlog**      | [Product Backlog Sprint 1](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-1), [Product Backlog Sprint 2](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-2), [Product Backlog Sprint 31](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-3) |
-| **Sprint Planning**      | i                     |
+| **Sprint Planning**      | [Sprint Planning 1](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-1), [Sprint Planning 2](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-2), [Sprint Planning 3](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-3)                      |
 | **Collaboration**        | j                     |
-| **Scrum Meetings**       | k                     |
-| **Sprint Retrospective** | l                     |
+| **Scrum Meetings**       | Please refer to Scrum Meetings tab in Wiki Sidebar.                     |
+| **Sprint Retrospective** | [Sprint Retrospective 1](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-1), [Sprint Retrospective 2](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-2), [Sprint Retrospective 3](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-3)                      |
