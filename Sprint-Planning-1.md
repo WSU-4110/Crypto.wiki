@@ -1,10 +1,9 @@
 
 ## Overview
 
-Sprint 1 Dates
+Sprint 1 Planning:
+06/01/2021
 
-- Start: 06/01/2021
-- End: 
 
 ## Planned Deliverables
 
