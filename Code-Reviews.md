@@ -2,7 +2,7 @@
 
 Code reviews were completed for all changes to the [Crypto]() project.
 
-Code reviews can be found within all pull requests created against the `main` branch.
+Code reviews can be found within all [pull requests](https://github.com/WSU-4110/Crypto/pulls?q=is%3Apr) created against the `main` branch.
 
 ## Code Review Requirements
 
