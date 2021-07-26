@@ -28,6 +28,8 @@
 
 ## Documentation
 
+- [Documentation](https://github.com/WSU-4110/Crypto/wiki/Documentation)
+
 ## Product Backlog
 
 - [Product Backlog Sprint 1](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-1)
