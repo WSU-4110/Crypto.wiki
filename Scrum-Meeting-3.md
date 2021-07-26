@@ -1,5 +1,5 @@
 
-|                  |                                                           |
+| Scrum Meeting 3                 |                                                           |
 | ---------------- | --------------------------------------------------------- |
 | **Contributors** | Viona Veseli, Chris Gumieny, Sadeem Shamoun, Abdul Rashid, Paul Weliczko, Ian Kwiotek |
 | **Description** | Finished tasks for presentation one, gathered more ideas for the project, practiced presentation one |
