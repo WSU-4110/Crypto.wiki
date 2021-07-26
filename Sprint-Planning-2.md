@@ -1,10 +1,8 @@
 
 ## Overview
 
-Sprint 2 Dates
-
-- Start: 06/22/2021
-- End: 
+Sprint Planning 2:
+06/22/2021
 
 ## Planned Deliverables
 
