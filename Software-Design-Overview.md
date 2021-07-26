@@ -6,6 +6,6 @@ In fact, functional programming is often considered a superior way to design sof
 
 The following screenshot was captured from Scott Wlaschin’s 2014 Functional programming design patterns presentation, available [here](https://vimeo.com/113588389).
 
-[[/images/fpDesign.PNG]]
+[[/images/fpDesign.png]]
 
 As you can see, functional programming itself is designed to eliminate the need for design patterns, which have been created in large part to address shortcomings and limitations in object-oriented programming.
