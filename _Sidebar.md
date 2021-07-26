@@ -18,6 +18,8 @@
 
 ## Code Reviews
 
+- [Code Reviews](https://github.com/WSU-4110/Crypto/wiki/Code-Reviews)
+
 ## Coding Convention
 
 ## Bug Management
