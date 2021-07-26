@@ -31,7 +31,7 @@
 | [FR16: Password Reset Guidance](https://github.com/WSU-4110/Crypto/issues/28)                                                               | 16       | Functional       | Closed |
 | [FR17: Manage User Profile](https://github.com/WSU-4110/Crypto/issues/29)                                                                   | 17       | Functional       | Closed |
 | [FR18: Create Alert Mechanism](https://github.com/WSU-4110/Crypto/issues/30)                                                                | 18       | Functional       | Open   |
-| [FR19: Select 5 Cryptocurrencies to Support](https://github.com/WSU-4110/Crypto/issues/33)                                                  | 19       | Functional       | Open   |
+| [FR19: Contact Us](https://github.com/WSU-4110/Crypto/issues/63)                                                  | 19       | Functional       | Open   |
 | [FR20: Home Page](https://github.com/WSU-4110/Crypto/issues/36)                                                                             | 20       | Functional       | Closed   |
 | [FR21: Navigation bar](https://github.com/WSU-4110/Crypto/issues/37)                                                                        | 21       | Functional       | Closed |
 | [FR22: Change User Information](https://github.com/WSU-4110/Crypto/issues/47)                                                               | 22       | Functional       | Closed |
