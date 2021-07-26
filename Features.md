@@ -1,0 +1,38 @@
+## Overview
+
+A list of all Features (Functional and Non-Functional) may be found in our Front-End repository under the Issues tab, [here](https://github.com/WSU-4110/Crypto/issues?q=is%3Aissue). Note that Completed issues will exist as `Closed` features.
+
+## Feature Table
+
+| Feature Title                                                                                                                                 | Priority | Requirement Type | Status |
+| --------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ---------------- | ------ |
+| \[NR1: Security - Encrypt User Data\](https://github.com/WSU-4110/Crypto/issues/19)                                                           | 1        | Non-Functional   | Closed |
+| \[NR2: Privacy - Privacy Agreement\](https://github.com/WSU-4110/Crypto/issues/20)                                                            | 2        | Non-Functional   | Open   |
+| \[NR3: Usability - FAQ User Documentation\](https://github.com/WSU-4110/Crypto/issues/21)                                                     | 3        | Non-Functional   | Closed |
+| \[NR4: Availability - Determine Hosting Platform & Deployment Strategy with High Availability\](https://github.com/WSU-4110/Crypto/issues/22) | 4        | Non-Functional   | Closed |
+| \[NR5: Performance - User interaction errors will be kept to a minimum.\](https://github.com/WSU-4110/Crypto/issues/23)                       | 5        | Non-Functional   | Closed |
+|                                                                                                                                               |          |                  |        |
+| \[FR1: User Registration\](https://github.com/WSU-4110/Crypto/issues/4)                                                                       | 1        | Functional       | Closed |
+| \[FR2: User Authentication\](https://github.com/WSU-4110/Crypto/issues/5)                                                                     | 2        | Functional       | Closed |
+| \[FR3: Email Signup\](https://github.com/WSU-4110/Crypto/issues/6)                                                                            | 3        | Functional       | Open   |
+| \[FR4: Manage Email Enrollment Status\](https://github.com/WSU-4110/Crypto/issues/7)                                                          | 4        | Functional       | Closed |
+| \[FR5: System update notifications\](https://github.com/WSU-4110/Crypto/issues/8)                                                             | 5        | Functional       | Closed |
+| \[FR6: Create watchlist\](https://github.com/WSU-4110/Crypto/issues/9)                                                                        | 6        | Functional       | Open   |
+| \[FR7: Manage watchlist\](https://github.com/WSU-4110/Crypto/issues/10)                                                                       | 7        | Functional       | Open   |
+| \[FR8: Enrolling in price target alerts\](https://github.com/WSU-4110/Crypto/issues/11)                                                       | 8        | Functional       | Open   |
+| \[FR9: Enrolling in whale transaction alerts\](https://github.com/WSU-4110/Crypto/issues/12)                                                  | 9        | Functional       | Open   |
+| \[FR10: Manage alert enrollment status\](https://github.com/WSU-4110/Crypto/issues/13)                                                        | 10       | Functional       | Open   |
+| \[FR11: Search site for cryptocurrency’s statistics\](https://github.com/WSU-4110/Crypto/issues/14)                                           | 11       | Functional       | Closed |
+| \[FR12: Third-party education\](https://github.com/WSU-4110/Crypto/issues/15)                                                                 | 12       | Functional       | Open   |
+| \[FR13: First-party education \](https://github.com/WSU-4110/Crypto/issues/16)                                                                | 13       | Functional       | Closed |
+| \[FR14: Cryptocurrency Price Chart\](https://github.com/WSU-4110/Crypto/issues/17)                                                            | 14       | Functional       | Open   |
+| \[FR15: Cryptocurrency Statistics\](https://github.com/WSU-4110/Crypto/issues/18)                                                             | 15       | Functional       | Closed |
+| \[FR16: Password Reset Guidance\](https://github.com/WSU-4110/Crypto/issues/28)                                                               | 16       | Functional       | Closed |
+| \[FR17: Manage User Profile\](https://github.com/WSU-4110/Crypto/issues/29)                                                                   | 17       | Functional       | Closed |
+| \[FR18: Create Alert Mechanism\](https://github.com/WSU-4110/Crypto/issues/30)                                                                | 18       | Functional       | Open   |
+| \[FR19: Select 5 Cryptocurrencies to Support\](https://github.com/WSU-4110/Crypto/issues/33)                                                  | 19       | Functional       | Open   |
+| \[FR20: Home Page\](https://github.com/WSU-4110/Crypto/issues/36)                                                                             | 20       | Functional       | Open   |
+| \[FR21: Navigation bar\](https://github.com/WSU-4110/Crypto/issues/37)                                                                        | 21       | Functional       | Closed |
+| \[FR22: Change User Information\](https://github.com/WSU-4110/Crypto/issues/47)                                                               | 22       | Functional       | Closed |
+|                                                                                                                                               |          |                  |        |
+| \[BUG: Fixing Password Reset Functionality\](https://github.com/WSU-4110/Crypto/issues/35)                                                    | 1        | Bug              | Closed |

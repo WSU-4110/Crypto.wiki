@@ -4,7 +4,7 @@
 
 ## Features
 
-- a
+- [Features](https://github.com/WSU-4110/Crypto/wiki/Features)
 
 ## Software Design
 
