@@ -34,7 +34,7 @@
 
 ## Collaboration
 
-## Scrum Meetingings
+## Scrum Meetings
 
 - [05/20/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-1)
 - [05/22/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-2)
@@ -56,7 +56,7 @@
 - [07/06/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-18)
 - [07/08/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-19)
 - [07/13/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-20)
-- [07/20/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-21)
+- [07/25/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-21)
 
 ## Sprint Retrospective
 

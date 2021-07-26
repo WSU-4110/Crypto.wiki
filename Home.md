@@ -13,7 +13,6 @@ React Application for Cryptocurrency
 - Ian Kwiotek
 - Abdul Rashid
 - Sadeem Shamoun
-- Paul Weliczko
 
 ## Project Criterion Reference Table
 
