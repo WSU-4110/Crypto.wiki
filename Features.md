@@ -1,6 +1,7 @@
 ## Overview
 
-A list of all Features (Functional, Non-Functional, and Bugs) may be found in our Front-End repository under the Issues tab, [here](https://github.com/WSU-4110/Crypto/issues?q=is%3Aissue). Note that Completed issues will exist as `Closed` features.
+- A list of all Features (Functional, Non-Functional, and Bugs) may be found in our Front-End repository under the Issues tab, [here](https://github.com/WSU-4110/Crypto/issues?q=is%3Aissue).
+- Note that Completed issues will exist as `Closed` features.
 
 ## Feature Table
 
