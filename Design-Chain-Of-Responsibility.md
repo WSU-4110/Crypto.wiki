@@ -12,13 +12,13 @@ Because we are not dealing with objects in functional programming, we can consid
 
 | Location          | Branch Name | Commit URI                                                                                                                                                                                   | Functions |
 | ----------------- | ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
-| Front End Project | main        | [https://github.com/WSU-4110/Crypto/commit/f8174b3b487f8b0d03ba2d19378631948fbbf742](https://github.com/WSU-4110/Crypto/commit/f8174b3b487f8b0d03ba2d19378631948fbbf742)                     |           |
+| Front End Project | main        | [https://github.com/WSU-4110/Crypto/commit/f8174b3b487f8b0d03ba2d19378631948fbbf742](https://github.com/WSU-4110/Crypto/commit/f8174b3b487f8b0d03ba2d19378631948fbbf742)                     | handleSubmit(),  postUser()         |
 |                   |
-| Back End Project  | main        | [https://github.com/WSU-4110/Crypto-Functions/commit/0bf76c7f021ab5ace074f5681e3b29949c8430e6](https://github.com/WSU-4110/Crypto-Functions/commit/0bf76c7f021ab5ace074f5681e3b29949c8430e6) |           |
+| Back End Project  | main        | [https://github.com/WSU-4110/Crypto-Functions/commit/0bf76c7f021ab5ace074f5681e3b29949c8430e6](https://github.com/WSU-4110/Crypto-Functions/commit/0bf76c7f021ab5ace074f5681e3b29949c8430e6) |    app.post()       |
 
 ## UML Class Diagram
 
-[[/images/corDiagram.PNG]]
+[[/images/corDiagram.png]]
 
 ## Explanation of Benefits
 
