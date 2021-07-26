@@ -8,7 +8,7 @@
 | **Feature Title**                                                                                                                                 | **Priority** | **Requirement Type** | **Status** |
 | --------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ---------------- | ------ |
 | [NR1: Security - Encrypt User Data](https://github.com/WSU-4110/Crypto/issues/19)                                                           | 1        | Non-Functional   | Closed |
-| [NR2: Privacy - Privacy Agreement](https://github.com/WSU-4110/Crypto/issues/20)                                                            | 2        | Non-Functional   | Open   |
+| [NR2: Privacy - Privacy Agreement](https://github.com/WSU-4110/Crypto/issues/20)                                                            | 2        | Non-Functional   | Closed   |
 | [NR3: Usability - FAQ User Documentation](https://github.com/WSU-4110/Crypto/issues/21)                                                     | 3        | Non-Functional   | Closed |
 | [NR4: Availability - Determine Hosting Platform & Deployment Strategy with High Availability](https://github.com/WSU-4110/Crypto/issues/22) | 4        | Non-Functional   | Closed |
 | [NR5: Performance - User interaction errors will be kept to a minimum.](https://github.com/WSU-4110/Crypto/issues/23)                       | 5        | Non-Functional   | Closed |
@@ -26,13 +26,14 @@
 | [FR11: Search site for cryptocurrency’s statistics](https://github.com/WSU-4110/Crypto/issues/14)                                           | 11       | Functional       | Closed |
 | [FR12: Third-party education](https://github.com/WSU-4110/Crypto/issues/15)                                                                 | 12       | Functional       | Open   |
 | [FR13: First-party education](https://github.com/WSU-4110/Crypto/issues/16)                                                                | 13       | Functional       | Closed |
-| [FR14: Cryptocurrency Price Chart](https://github.com/WSU-4110/Crypto/issues/17)                                                            | 14       | Functional       | Open   |
+| [FR14: Cryptocurrency Price Chart](https://github.com/WSU-4110/Crypto/issues/17)                                                            | 14       | Functional       | Closed  |
 | [FR15: Cryptocurrency Statistics](https://github.com/WSU-4110/Crypto/issues/18)                                                             | 15       | Functional       | Closed |
 | [FR16: Password Reset Guidance](https://github.com/WSU-4110/Crypto/issues/28)                                                               | 16       | Functional       | Closed |
 | [FR17: Manage User Profile](https://github.com/WSU-4110/Crypto/issues/29)                                                                   | 17       | Functional       | Closed |
 | [FR18: Create Alert Mechanism](https://github.com/WSU-4110/Crypto/issues/30)                                                                | 18       | Functional       | Open   |
-| [FR19: Select 5 Cryptocurrencies to Support](https://github.com/WSU-4110/Crypto/issues/33)                                                  | 19       | Functional       | Open   |
-| [FR20: Home Page](https://github.com/WSU-4110/Crypto/issues/36)                                                                             | 20       | Functional       | Open   |
+| [FR19: Contact us ](https://github.com/WSU-4110/Crypto/issues/63) 
+| 19       | Functional       | Open   |
+| [FR20: Home Page](https://github.com/WSU-4110/Crypto/issues/36)                                                                             | 20       | Functional       | Closed   |
 | [FR21: Navigation bar](https://github.com/WSU-4110/Crypto/issues/37)                                                                        | 21       | Functional       | Closed |
 | [FR22: Change User Information](https://github.com/WSU-4110/Crypto/issues/47)                                                               | 22       | Functional       | Closed |
 |                                                                                                                                               |          |                  |        |
