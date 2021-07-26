@@ -1,10 +1,9 @@
 
 ## Overview
 
-Sprint 3 Dates
+Sprint Planning 3:
+07/13/2021
 
-- Start: 07/13/2021
-- End: 
 
 ## Planned Deliverables
 
