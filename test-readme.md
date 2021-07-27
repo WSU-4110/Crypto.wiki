@@ -10,7 +10,7 @@
 
 ## Hosted Site Location
 
-React Application for Cryptocurrency alerts, charts, statics and more.\
+React Application for Cryptocurrency alerts, charts, statics and more.
  - [Crypto Pro](https://auth-development-751fc.web.app/)
 
 
