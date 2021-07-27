@@ -21,6 +21,8 @@ In our third sprint we will be focusing on completing these requirements:
  * FR14: Cryptocurrency Price Chart
  * FR15: Cryptocurrency Statistics
  * FR18: Create Alert Mechanism
+ * FR19: Contact Us
+ * FR20: Home Page
 
 
 These features are now secondary features:
