@@ -14,7 +14,6 @@ In our third sprint we will be focusing on completing these requirements:
  * FR3: Email Signup
  * FR5: System update notifications
  * FR8: Enrolling in price target alerts
- * FR9: Enrolling in whale transaction alerts
  * FR10: Manage alert enrollment status
  * FR11: Search site for cryptocurrency’s statistics
  * FR12: Third-party education
@@ -30,6 +29,7 @@ These features are now secondary features:
 
  * FR6: Create watchlist
  * FR7: Manage watchlist
+ * FR9: Enrolling in whale transaction alerts
 
 
 
