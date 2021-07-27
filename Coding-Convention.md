@@ -30,37 +30,21 @@
 |File Name|Description|
 |---------|-----------|
 |CryptoChart.js| Action for cryptocurrency charts|
-
- - CryptoChartHeader.js: Config for cryptocurrency charts
-
- - EmailSignup.js: Email signup for subscription service 
-
- - FirstPartyEducation.js: First-Party Education
-
- - ForgotPassword.js: Password Reset
-
- - FormatChart.js: Setup for cryptocurrency charts
-
- - Header.js: Navigation for website 
-
- - Help.js: FAQ page 
-
- - Login.js: User login 
-
- - Policy.js: Privacy Policy 
-
- - PrivateRoute.js: Route to lock down pages that users need to be singed in to access
-
- - Profile.js: User Profile
-
- - ProfileChange.js: Change user email and change user password 
-
- - Register.js: User registration 
-
- - Search.js: Cryptocurrency search 
-
- - SystemUpdates.js: Past and future system updates and bug fixes 
-
- - ThirdPartyEducation.js: Third-Party Education
+|CryptoChartHeader.js| Config for cryptocurrency charts|
+|EmailSignup.js| Email signup for subscription service |
+|FirstPartyEducation.js| First-Party Education|
+|ForgotPassword.js| Password Reset|
+|FormatChart.js| Setup for cryptocurrency charts|
+|Header.js| Navigation for website |
+| Help.js| FAQ page |
+|Login.js| User login |
+|Policy.js| Privacy Policy  |
+|PrivateRoute.js| Route to lock down pages that users need to be singed in to access |
+|Profile.js| User Profile |
+|ProfileChange.js| Change user email and change user password  |
+|Register.js| User registration |
+|Search.js| Cryptocurrency search | 
+|SystemUpdates.js| Past and future system updates and bug fixes  |
+|ThirdPartyEducation.js| Third-Party Education |
 
 
