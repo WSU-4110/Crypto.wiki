@@ -22,7 +22,7 @@ React Application for Cryptocurrency
 | **Software Design**      | [Software Design Overview](https://github.com/WSU-4110/Crypto/wiki/Software-Design-Overview), [Design - Chain of Responsibility](https://github.com/WSU-4110/Crypto/wiki/Design-Chain-Of-Responsibility)                     |
 | **Unit Testing**         | [Unit Testing Overview](https://github.com/WSU-4110/Crypto/wiki/Unit-Testing), [Unit Testing- Ian's Branch](https://github.com/WSU-4110/Crypto/wiki/Unit-Testing-Ian-Branch)                      |
 | **Code Reviews**         | [Code Reviews](https://github.com/WSU-4110/Crypto/wiki/Code-Reviews)                     |
-| **Coding Convention**    | e                     |
+| **Coding Convention**    | [Coding Convention](https://github.com/WSU-4110/Crypto/wiki/Coding-Convention)                     |
 | **Bug Management**       | [Bug Management](https://github.com/WSU-4110/Crypto/wiki/Bug-Management)                     |
 | **Documentation**        | g                     |
 | **Product Backlog**      | [Product Backlog Sprint 1](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-1), [Product Backlog Sprint 2](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-2), [Product Backlog Sprint 31](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-3) |
