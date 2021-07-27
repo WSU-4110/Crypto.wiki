@@ -7,6 +7,7 @@
  * NR4: Availability - Determine Hosting Platform & Deployment Strategy with High Availability
  * FR1: User Registration
  * FR2: User Authentication
+ * FR3: Email Signup
  * FR4: Manage Email Enrollment Status
  * FR13: First-party education
  * FR16: Password Reset Guidance
@@ -26,7 +27,7 @@
 
 **Improvements** 
 
- * FR3: Email Signup
+
  * FR12: Third-party education
 
 
