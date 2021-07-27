@@ -25,7 +25,7 @@ React Application for Cryptocurrency
 | **Coding Convention**    | [Coding Convention](https://github.com/WSU-4110/Crypto/wiki/Coding-Convention)                     |
 | **Bug Management**       | [Bug Management](https://github.com/WSU-4110/Crypto/wiki/Bug-Management)                     |
 | **Documentation**        | [Documentation](https://github.com/WSU-4110/Crypto/wiki/Documentation)                    |
-| **Product Backlog**      | [Product Backlog Sprint 1](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-1), [Product Backlog Sprint 2](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-2), [Product Backlog Sprint 31](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-3) |
+| **Product Backlog**      | [Product Backlog Sprint 1](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-1), [Product Backlog Sprint 2](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-2), [Product Backlog Sprint 3](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-3) |
 | **Sprint Planning**      | [Sprint Planning 1](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-1), [Sprint Planning 2](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-2), [Sprint Planning 3](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-3)                      |
 | **Collaboration**        | [Collaboration](https://github.com/WSU-4110/Crypto/wiki/Collaboration)                     |
 | **Scrum Meetings**       | Please refer to Scrum Meetings tab in Wiki Sidebar.                     |
