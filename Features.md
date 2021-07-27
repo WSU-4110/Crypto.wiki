@@ -21,7 +21,7 @@
 | [FR6: Create watchlist](https://github.com/WSU-4110/Crypto/issues/9)                                                                        | 6        | Functional       | Open   |
 | [FR7: Manage watchlist](https://github.com/WSU-4110/Crypto/issues/10)                                                                       | 7        | Functional       | Open   |
 | [FR8: Enrolling in price target alerts](https://github.com/WSU-4110/Crypto/issues/11)                                                       | 8        | Functional       | Closed |
-| [FR9: Enrolling in whale transaction alerts](https://github.com/WSU-4110/Crypto/issues/12)                                                  | 9        | Functional       | Open   |
+| [FR9: Enrolling in whale transaction alerts](https://github.com/WSU-4110/Crypto/issues/12)                                                  | 9        | Functional       | Deprioritized |
 | [FR10: Manage alert enrollment status](https://github.com/WSU-4110/Crypto/issues/13)                                                        | 10       | Functional       | Closed |
 | [FR11: Search site for cryptocurrency’s statistics](https://github.com/WSU-4110/Crypto/issues/14)                                           | 11       | Functional       | Closed |
 | [FR12: Third-party education](https://github.com/WSU-4110/Crypto/issues/15)                                                                 | 12       | Functional       | Open   |
