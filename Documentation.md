@@ -12,6 +12,6 @@ The `readme.md` contains documentation describing the functionalities, purpose, 
 
 ## `installation.md`
 
-The `installation.md` file may be found here.
+The `installation.md` file may be found [here](https://github.com/WSU-4110/Crypto/blob/main/installation.md)
 
 The `installation.md` contains documentation describing the system requirements and instructions to build and install the software.
