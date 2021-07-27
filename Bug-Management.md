@@ -15,4 +15,4 @@ A List of Bugs introduced during project development may be found in the followi
 | ------------------------------------------------------------------------------------------ | -------- | ---------------- | ------ |
 | [BUG: Fixing Password Reset Functionality](https://github.com/WSU-4110/Crypto/issues/35) | 1        | Bug              | Closed |
 | [BUG: Fixing Firebase Hosting](https://github.com/WSU-4110/Crypto/issues/64) | 2        | Bug              | Closed |
-| [BUG: Fixing User Profile](hhttps://github.com/WSU-4110/Crypto/issues/65) | 3        | Bug              | Closed |
+| [BUG: Fixing User Profile](https://github.com/WSU-4110/Crypto/issues/65) | 3        | Bug              | Closed |
