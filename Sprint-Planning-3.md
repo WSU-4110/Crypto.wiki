@@ -24,7 +24,7 @@ In our third sprint we will be focusing on completing these requirements:
  * FR20: Home Page
 
 
-These features are now secondary features:
+These features have been deprioritized:
 
 
  * FR6: Create watchlist
