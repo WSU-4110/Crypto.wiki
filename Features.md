@@ -8,7 +8,8 @@
 |Requirement Type|Count Delivered|
 |----------------|---------------|
 |Non-Functional|5|
-|Functional||
+|Functional|17|
+|Bug||
 
 
 |Status Key|   |
