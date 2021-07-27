@@ -54,4 +54,5 @@
 | [BUG: Fixing Firebase Hosting](https://github.com/WSU-4110/Crypto/issues/64) | 2        | Bug              | Closed |
 | [BUG: Fixing User Profile](https://github.com/WSU-4110/Crypto/issues/65) | 3        | Bug              | Closed |
 | [BUG: Fixing Third Party Education](https://github.com/WSU-4110/Crypto/issues/76) | 4        | Bug              | Open |
+| [BUG: Alert Users when Invalid Credentials are Supplied (Login)](https://github.com/WSU-4110/Crypto/issues/70) | 5        | Bug              | Open |
 
