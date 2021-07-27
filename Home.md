@@ -27,6 +27,6 @@ React Application for Cryptocurrency
 | **Documentation**        | g                     |
 | **Product Backlog**      | [Product Backlog Sprint 1](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-1), [Product Backlog Sprint 2](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-2), [Product Backlog Sprint 31](https://github.com/WSU-4110/Crypto/wiki/Product-Backlog-3) |
 | **Sprint Planning**      | [Sprint Planning 1](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-1), [Sprint Planning 2](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-2), [Sprint Planning 3](https://github.com/WSU-4110/Crypto/wiki/Sprint-Planning-3)                      |
-| **Collaboration**        | j                     |
+| **Collaboration**        | [Collaboration](https://github.com/WSU-4110/Crypto/wiki/Collaboration)                     |
 | **Scrum Meetings**       | Please refer to Scrum Meetings tab in Wiki Sidebar.                     |
 | **Sprint Retrospective** | [Sprint Retrospective 1](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-1), [Sprint Retrospective 2](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-2), [Sprint Retrospective 3](https://github.com/WSU-4110/Crypto/wiki/Sprint-Retrospective-3)                      |
