@@ -20,9 +20,9 @@
 | [FR5: System update notifications](https://github.com/WSU-4110/Crypto/issues/8)                                                             | 5        | Functional       | Closed |
 | [FR6: Create watchlist](https://github.com/WSU-4110/Crypto/issues/9)                                                                        | 6        | Functional       | Open   |
 | [FR7: Manage watchlist](https://github.com/WSU-4110/Crypto/issues/10)                                                                       | 7        | Functional       | Open   |
-| [FR8: Enrolling in price target alerts](https://github.com/WSU-4110/Crypto/issues/11)                                                       | 8        | Functional       | Open   |
+| [FR8: Enrolling in price target alerts](https://github.com/WSU-4110/Crypto/issues/11)                                                       | 8        | Functional       | Closed |
 | [FR9: Enrolling in whale transaction alerts](https://github.com/WSU-4110/Crypto/issues/12)                                                  | 9        | Functional       | Open   |
-| [FR10: Manage alert enrollment status](https://github.com/WSU-4110/Crypto/issues/13)                                                        | 10       | Functional       | Open   |
+| [FR10: Manage alert enrollment status](https://github.com/WSU-4110/Crypto/issues/13)                                                        | 10       | Functional       | Closed |
 | [FR11: Search site for cryptocurrency’s statistics](https://github.com/WSU-4110/Crypto/issues/14)                                           | 11       | Functional       | Closed |
 | [FR12: Third-party education](https://github.com/WSU-4110/Crypto/issues/15)                                                                 | 12       | Functional       | Open   |
 | [FR13: First-party education](https://github.com/WSU-4110/Crypto/issues/16)                                                                | 13       | Functional       | Closed |
@@ -30,7 +30,7 @@
 | [FR15: Cryptocurrency Statistics](https://github.com/WSU-4110/Crypto/issues/18)                                                             | 15       | Functional       | Closed |
 | [FR16: Password Reset Guidance](https://github.com/WSU-4110/Crypto/issues/28)                                                               | 16       | Functional       | Closed |
 | [FR17: Manage User Profile](https://github.com/WSU-4110/Crypto/issues/29)                                                                   | 17       | Functional       | Closed |
-| [FR18: Create Alert Mechanism](https://github.com/WSU-4110/Crypto/issues/30)                                                                | 18       | Functional       | Open   |
+| [FR18: Create Alert Mechanism](https://github.com/WSU-4110/Crypto/issues/30)                                                                | 18       | Functional       | Closed |
 | [FR19: Contact Us](https://github.com/WSU-4110/Crypto/issues/63)                                                  | 19       | Functional       | Open   |
 | [FR20: Home Page](https://github.com/WSU-4110/Crypto/issues/36)                                                                             | 20       | Functional       | Closed   |
 | [FR21: Navigation bar](https://github.com/WSU-4110/Crypto/issues/37)                                                                        | 21       | Functional       | Closed |
