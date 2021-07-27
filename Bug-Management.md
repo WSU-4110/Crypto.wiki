@@ -14,3 +14,4 @@ A List of Bugs intrudced during project development may be found in the followin
 | Bug Title                                                                                  | Priority | Requirement Type | Status |
 | ------------------------------------------------------------------------------------------ | -------- | ---------------- | ------ |
 | [BUG: Fixing Password Reset Functionality](https://github.com/WSU-4110/Crypto/issues/35) | 1        | Bug              | Closed |
+| [BUG: Fixing Firebase Hosting](https://github.com/WSU-4110/Crypto/issues/64) | 2        | Bug              | Closed |
