@@ -13,6 +13,7 @@
  * FR4: Manage Email Enrollment Status
  * FR5: System update notifications
  * FR11: Search site for cryptocurrency’s statistics
+ * FR12: Third-party education
  * FR13: First-party education
  * FR14: Cryptocurrency Price Chart
  * FR15: Cryptocurrency Statistics
