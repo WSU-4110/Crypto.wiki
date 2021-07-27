@@ -1,59 +1,59 @@
 ## src
 
--Index.js : Our main file
+ - Index.js : Our main file
 
--App.js: Deals with routing on website
+ - App.js: Deals with routing on website
 
--Firebase.js: Where firebase authorization is imported and creates and initialized a firebase app instance by using the hidden environment variables 
+ - Firebase.js: Where firebase authorization is imported and creates and initialized a firebase app instance by using the hidden environment variables 
 
 
 
 ## src/context
 
--AuthContext.js: Context page for authentication. Allows us to share values between components without having to explicitly pass a prop though.  The context page contains multiple firebase functions that deal with user registration, login and more. 
+ - AuthContext.js: Context page for authentication. Allows us to share values between components without having to explicitly pass a prop though.  The context page contains multiple firebase functions that deal with user registration, login and more. 
 
 
 ## src/services
 
 
--userClient.js: postUser request for backend 
+ - userClient.js: postUser request for backend 
 
 
 
 ## src/components 
 
--CryptoChart.js: Action for cryptocurrency charts
+ - CryptoChart.js: Action for cryptocurrency charts
 
--CryptoChartHeader.js: Config for cryptocurrency charts
+ - CryptoChartHeader.js: Config for cryptocurrency charts
 
--EmailSignup.js: Email signup for subscription service 
+ - EmailSignup.js: Email signup for subscription service 
 
--FirstPartyEducation.js: First-Party Education
+ - FirstPartyEducation.js: First-Party Education
 
--ForgotPassword.js: Password Reset
+ - ForgotPassword.js: Password Reset
 
--FormatChart.js: Setup for cryptocurrency charts
+ - FormatChart.js: Setup for cryptocurrency charts
 
--Header.js: Navigation for website 
+ - Header.js: Navigation for website 
 
--Help.js: FAQ page 
+ - Help.js: FAQ page 
 
--Login.js: User login 
+ - Login.js: User login 
 
--Policy.js: Privacy Policy 
+ - Policy.js: Privacy Policy 
 
--PrivateRoute.js: Route to lock down pages that users need to be singed in to access
+ - PrivateRoute.js: Route to lock down pages that users need to be singed in to access
 
--Profile.js: User Profile
+ - Profile.js: User Profile
 
--ProfileChange.js: Change user email and change user password 
+ - ProfileChange.js: Change user email and change user password 
 
--Register.js: User registration 
+ - Register.js: User registration 
 
--Search.js: Cryptocurrency search 
+ - Search.js: Cryptocurrency search 
 
--SystemUpdates.js: Past and future system updates and bug fixes 
+ - SystemUpdates.js: Past and future system updates and bug fixes 
 
--ThirdPartyEducation.js: Third-Party Education
+ - ThirdPartyEducation.js: Third-Party Education
 
 
