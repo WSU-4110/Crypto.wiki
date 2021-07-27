@@ -7,21 +7,21 @@
 
  - Index.js : Our main file.
 
- - App.js: Deals with routing on website.
+ - App.js: Deals with routing, determines what happens when users visit pages.
 
- - Firebase.js: Where firebase authorization is imported and creates and initialized a firebase app instance by using the hidden environment variables. 
+ - Firebase.js: Where Firebase authorization is imported and creates and initialized a Firebase app instance by using the hidden environment variables. 
 
 
 
 **src/context**
 
- - AuthContext.js: Context page for authentication. Allows us to share values between components without having to explicitly pass a prop though.  The context page contains multiple firebase functions that deal with user registration, login and more. 
+ - AuthContext.js: Context page for authentication. Allows us to share values between components without having to explicitly pass a prop though.  The context page contains multiple Firebase functions that deal with user registration, login and more. 
 
 
 **src/services**
 
 
- - userClient.js: postUser request for backend
+ - userClient.js: postUser request for back-end
 
 
 
