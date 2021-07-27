@@ -10,7 +10,7 @@ The `readme.md` file may be found [here](https://github.com/WSU-4110/Crypto/blob
 
 The `readme.md` contains documentation describing the functionalities, purpose, and project contributors.
 
-## installation.md
+## `installation.md`
 
 The `installation.md` file may be found here.
 
