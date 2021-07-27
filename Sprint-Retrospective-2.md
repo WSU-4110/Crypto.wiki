@@ -27,6 +27,6 @@
 **Improvements** 
 
  * FR3: Email Signup
- * FR13: First-party education
+ * FR12: Third-party education
 
 
