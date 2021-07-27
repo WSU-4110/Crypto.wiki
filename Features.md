@@ -5,7 +5,8 @@
 
 ## Feature Table
 
-Status Key
+**Status Key**
+
 - Open: An open issue in the backlog waiting to be completed.
 - Closed: A backlog issue that has been completed and delivered to production branch `main`.
 - Deprioritized: An issue that has been removed from the backlog in favor of higher-priority work.
