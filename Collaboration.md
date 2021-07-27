@@ -38,7 +38,11 @@ Contributors can be found [here](https://github.com/WSU-4110/Crypto/graphs/contr
 
  * NR4: Availability - Determine Hosting Platform & Deployment Strategy with High Availability
  * NR5: Performance - User interaction errors will be kept to a minimum.
+ * FR8: Enrolling in price target alerts
+ * FR10: Manage alert enrollment status
  * FR17: Create and Manage User Profile
+ * FR18: Create Alert Mechanism
+ * FR19: Contact Us
 
  
 
