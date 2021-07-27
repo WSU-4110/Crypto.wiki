@@ -24,7 +24,8 @@ Contributors can be found [here](https://github.com/WSU-4110/Crypto/graphs/contr
 **Chris Gumieny**
 
 
- * NR5: Performance - User interaction errors will be kept to a minimum.
+ * NR5: Performance - User interaction errors will be kept to a minimum
+ * FR3: Email Signup
  * FR4: Manage Email Enrollment Status
  * FR13: First-party education
  * FR15: Cryptocurrency Statistics
