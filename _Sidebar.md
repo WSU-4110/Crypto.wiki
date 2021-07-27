@@ -44,6 +44,8 @@
 
 ## Collaboration
 
+- [Collaboration](https://github.com/WSU-4110/Crypto/wiki/Collaboration)
+
 ## Scrum Meetings
 
 - [05/20/2021](https://github.com/WSU-4110/Crypto/wiki/Scrum-Meeting-1)
