@@ -5,6 +5,11 @@
 
 ## Feature Table
 
+Status Key
+- Open: An open issue in the backlog waiting to be completed.
+- Closed: A backlog issue that has been completed and delivered to production branch `main`.
+- Deprioritized: An issue that has been removed from the backlog in favor of higher-priority work.
+
 | **Feature Title**                                                                                                                                 | **Priority** | **Requirement Type** | **Status** |
 | --------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ---------------- | ------ |
 | [NR1: Security - Encrypt User Data](https://github.com/WSU-4110/Crypto/issues/19)                                                           | 1        | Non-Functional   | Closed |
