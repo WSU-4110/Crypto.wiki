@@ -13,19 +13,19 @@
 
 
 
-**src/context**
+## **src/context**
 
  - AuthContext.js: Context page for authentication. Allows us to share values between components without having to explicitly pass a prop though.  The context page contains multiple Firebase functions that deal with user registration, login and more. 
 
 
-**src/services**
+## **src/services**
 
 
  - userClient.js: postUser request for back-end
 
 
 
-**src/components**
+## **src/components**
 
  - CryptoChart.js: Action for cryptocurrency charts
 
