@@ -9,7 +9,7 @@
 |----------------|---------------|
 |Non-Functional|5|
 |Functional|17|
-|Bug||
+|Bug|3|
 
 
 |Status Key|   |
