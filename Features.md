@@ -15,7 +15,7 @@
 |                                                                                                                                               |          |                  |        |
 | [FR1: User Registration](https://github.com/WSU-4110/Crypto/issues/4)                                                                       | 1        | Functional       | Closed |
 | [FR2: User Authentication](https://github.com/WSU-4110/Crypto/issues/5)                                                                     | 2        | Functional       | Closed |
-| [FR3: Email Signup](https://github.com/WSU-4110/Crypto/issues/6)                                                                            | 3        | Functional       | Open   |
+| [FR3: Email Signup](https://github.com/WSU-4110/Crypto/issues/6)                                                                            | 3        | Functional       | Closed   |
 | [FR4: Manage Email Enrollment Status](https://github.com/WSU-4110/Crypto/issues/7)                                                          | 4        | Functional       | Closed |
 | [FR5: System update notifications](https://github.com/WSU-4110/Crypto/issues/8)                                                             | 5        | Functional       | Closed |
 | [FR6: Create watchlist](https://github.com/WSU-4110/Crypto/issues/9)                                                                        | 6        | Functional       | Open   |
