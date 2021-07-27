@@ -9,7 +9,7 @@ Bug Management was kept to a minimum during the development phase of our project
 
 ## Bug Tracking
 
-A List of Bugs intrudced during project development may be found in the following table
+A List of Bugs introduced during project development may be found in the following table
 
 | Bug Title                                                                                  | Priority | Requirement Type | Status |
 | ------------------------------------------------------------------------------------------ | -------- | ---------------- | ------ |
