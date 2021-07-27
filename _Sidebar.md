@@ -22,6 +22,8 @@
 
 ## Coding Convention
 
+- [Coding Convention](https://github.com/WSU-4110/Crypto/wiki/Coding-Convention)
+
 ## Bug Management
 
 - [Bug Management](https://github.com/WSU-4110/Crypto/wiki/Bug-Management)
