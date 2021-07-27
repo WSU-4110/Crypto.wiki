@@ -5,6 +5,12 @@
 
 ## Feature Table
 
+|Requirement Type|Count Delivered|
+|----------------|---------------|
+|Non-Functional|5|
+|Functional||
+
+
 |Status Key|   |
 |----------|---|
 |Open|An open issue in the backlog waiting to be completed.|
