@@ -12,6 +12,8 @@
  * FR3: Email Signup
  * FR4: Manage Email Enrollment Status
  * FR5: System update notifications
+ * FR8: Enrolling in price target alerts
+ * FR10: Manage alert enrollment status
  * FR11: Search site for cryptocurrency’s statistics
  * FR12: Third-party education
  * FR13: First-party education
@@ -19,24 +21,15 @@
  * FR15: Cryptocurrency Statistics
  * FR16: Password Reset Guidance
  * FR17: Create and Manage User Profile
+ * FR18: Create Alert Mechanism
+ * FR19: Contact Us
  * FR20: Home Page
  * FR21: Navigation bar
  * FR22: Change User Information
 
 
-**What is not working** 
-
  
- * FR8: Enrolling in price target alerts
- * FR9: Enrolling in whale transaction alerts
- * FR10: Manage alert enrollment status
- * FR18: Create Alert Mechanism
- * FR19: Contact Us
-
-
-
-
-**Improvements** 
+ 
 
 
 
