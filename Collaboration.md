@@ -46,10 +46,12 @@ Contributors can be found [here](https://github.com/WSU-4110/Crypto/graphs/contr
 
  * NR2: Privacy - Privacy Agreement
  * NR3: Usability - FAQ User Documentation
+ * FR13: First-party education
 
 
 **Sadeem Shamoun**
 
 
  * FR11: Search site for cryptocurrency’s statistics
+ * FR12: Third-party education
  * FR15: Cryptocurrency Statistics
