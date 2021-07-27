@@ -24,7 +24,7 @@
 
 **What is not working** 
 
- * FR3: Email Signup
+ 
  * FR8: Enrolling in price target alerts
  * FR9: Enrolling in whale transaction alerts
  * FR10: Manage alert enrollment status
