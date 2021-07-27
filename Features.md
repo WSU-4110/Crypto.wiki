@@ -25,8 +25,8 @@
 | [FR3: Email Signup](https://github.com/WSU-4110/Crypto/issues/6)                                                                            | 3        | Functional       | Closed   |
 | [FR4: Manage Email Enrollment Status](https://github.com/WSU-4110/Crypto/issues/7)                                                          | 4        | Functional       | Closed |
 | [FR5: System update notifications](https://github.com/WSU-4110/Crypto/issues/8)                                                             | 5        | Functional       | Closed |
-| [FR6: Create watchlist](https://github.com/WSU-4110/Crypto/issues/9)                                                                        | 6        | Functional       | Open   |
-| [FR7: Manage watchlist](https://github.com/WSU-4110/Crypto/issues/10)                                                                       | 7        | Functional       | Open   |
+| [FR6: Create watchlist](https://github.com/WSU-4110/Crypto/issues/9)                                                                        | 6        | Functional       | Deprioritized|
+| [FR7: Manage watchlist](https://github.com/WSU-4110/Crypto/issues/10)                                                                       | 7        | Functional       | Deprioritized|
 | [FR8: Enrolling in price target alerts](https://github.com/WSU-4110/Crypto/issues/11)                                                       | 8        | Functional       | Closed |
 | [FR9: Enrolling in whale transaction alerts](https://github.com/WSU-4110/Crypto/issues/12)                                                  | 9        | Functional       | Deprioritized |
 | [FR10: Manage alert enrollment status](https://github.com/WSU-4110/Crypto/issues/13)                                                        | 10       | Functional       | Closed |
