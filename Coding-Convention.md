@@ -5,11 +5,11 @@
 
 **src**
 
- - Index.js : Our main file
+ - Index.js : Our main file.
 
- - App.js: Deals with routing on website
+ - App.js: Deals with routing on website.
 
- - Firebase.js: Where firebase authorization is imported and creates and initialized a firebase app instance by using the hidden environment variables 
+ - Firebase.js: Where firebase authorization is imported and creates and initialized a firebase app instance by using the hidden environment variables. 
 
 
 
@@ -21,7 +21,7 @@
 **src/services**
 
 
- - userClient.js: postUser request for backend 
+ - userClient.js: postUser request for backend
 
 
 
