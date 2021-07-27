@@ -9,6 +9,7 @@
  * NR5: Performance - User interaction errors will be kept to a minimum.
  * FR1: User Registration
  * FR2: User Authentication
+ * FR3: Email Signup
  * FR4: Manage Email Enrollment Status
  * FR5: System update notifications
  * FR11: Search site for cryptocurrency’s statistics
@@ -36,7 +37,7 @@
 
 **Improvements** 
 
- * FR3: Email Signup
+
 
 
 
